@@ -16,7 +16,7 @@
     <div class="payment-card">
 
         <div class="qr-section">
-            <img src="{{ asset('images/qris.png') }}" alt="QRIS Code" class="qr-code">
+            <img src="{{ asset('image/qris.jpg') }}" alt="QRIS Code" class="qr-code">
         </div>
 
         <div class="info-section">

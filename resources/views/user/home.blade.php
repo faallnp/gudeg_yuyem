@@ -41,8 +41,8 @@
             <div class="col-lg-6 text-center">
 
                 <img
-                    src="{{ asset('image/NagumoXOsaragi.jpeg') }}"
-                    class="img-fluid hero-image"
+                    src="{{ asset('image/Gudeg.jpg') }}"
+                    class="img-fluid hero-image rounded-4"
                     alt="Gudeg">
 
             </div>
