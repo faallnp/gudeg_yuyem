@@ -98,7 +98,6 @@ Route::middleware('admin.auth')
 
 // ==============================
 // DEBUG DATABASE
-// (Boleh dihapus nanti jika project sudah selesai)
 // ==============================
 
 Route::get('/cek-db', function () {
