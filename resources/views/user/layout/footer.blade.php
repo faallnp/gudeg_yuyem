@@ -8,10 +8,8 @@
             
             <!-- Right: Navigation -->
             <div class="footer-nav">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-                <a href="#">Contact Us</a>
-                <a href="#">Location</a>
+                <a href="https://wa.me/6282159598283" target="_blank">Kontak</a>
+                <a href="https://maps.app.goo.gl/kThvDHmainvMxr6B9" target="_blank">Lokasi</a>
             </div>
         </div>
         

@@ -70,14 +70,15 @@
 
                             <div class="input-group">
 
-                                <span class="input-group-text">+62</span>
-
                                 <input
                                     type="text"
                                     name="phone"
                                     class="form-control @error('phone') is-invalid @enderror"
-                                    placeholder="812-3456-7890"
-                                    value="{{ old('phone') }}">
+                                    placeholder="081234567890"
+                                    value="{{ old('phone') }}"
+                                    inputmode="numeric"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+                                    required>
 
                                 @error('phone')
                                     <div class="invalid-feedback d-block">{{ $message }}</div>

@@ -243,7 +243,7 @@
                                         type="text"
                                         name="phone"
                                         class="form-control @error('phone') is-invalid @enderror"
-                                        placeholder="812-3456-7890"
+                                        placeholder="081234567890"
                                         value="{{ old('phone') ?? $user->phone }}"
                                         inputmode="numeric"
                                         oninput="this.value = this.value.replace(/[^0-9]/g, '')"
