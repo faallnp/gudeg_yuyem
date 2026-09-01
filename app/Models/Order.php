@@ -26,7 +26,7 @@ class Order extends Model
     protected static function boot()
     {
         parent::boot();
-
+        // Ambil tanggal hari ini
         static::creating(function ($model) {
             $today = Carbon::now()->toDateString();
 

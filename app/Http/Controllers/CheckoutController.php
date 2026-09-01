@@ -24,7 +24,7 @@ class CheckoutController extends Controller
 
         return view('user.checkout', compact('cart', 'total', 'user'));
     }
-
+    //validasi
     public function store(Request $request)
     {
         $request->validate([
@@ -33,7 +33,7 @@ class CheckoutController extends Controller
             'address' => $request->delivery_method === 'Di Antar' ? 'required' : 'nullable',
             'delivery_method' => 'required|in:Ambil Sendiri,Di Antar',
         ]);
-
+        //cek cart kosong
         if (count(session('cart', [])) == 0) {
             return redirect()->route('checkout.index');
         }
@@ -132,6 +132,7 @@ class CheckoutController extends Controller
 
             }
 
+            //simpan tramsaksi
             DB::commit();
 
             session()->forget('cart');
