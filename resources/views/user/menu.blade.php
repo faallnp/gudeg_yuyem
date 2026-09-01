@@ -14,8 +14,7 @@
 
         <p class="menu-description">
            Nikmati pilihan hidangan kami yang kaya akan warisan budaya, 
-           dimasak perlahan selama 24 jam untuk menghadirkan cita rasa 
-           autentik Yogyakarta bagi Anda.
+           menghadirkan cita rasa autentik Yogyakarta bagi Anda.
         </p>
 
         <!-- Search -->
