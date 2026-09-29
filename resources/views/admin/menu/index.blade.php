@@ -23,7 +23,7 @@
         <div class="stat-card-menu">
             <div class="stat-label">Total MENU</div>
             <div class="stat-value">{{ $menus->count() }}</div>
-            <div class="stat-change">BULAN INI</div>
+            <div class="stat-change">MENU DIBUAT</div>
         </div>
 
         <div class="stat-card-menu">
@@ -58,7 +58,7 @@
         </div>
     </div>
 
-    <div class="menu-table-section">
+    <div class="table-responsive">
         <table class="menu-table" id="menuTable">
             <thead>
                 <tr>

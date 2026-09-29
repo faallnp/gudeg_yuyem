@@ -342,6 +342,112 @@
     box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
 }
 
+.order-detail-container {
+    padding: 40px 0;
+}
+
+.order-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 0 20px;
+}
+
+.order-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #F5E6D3;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #4B2E2E;
+    min-width: 150px;
+    font-size: 14px;
+}
+
+.info-value {
+    color: #6B3F1D;
+    font-size: 14px;
+    text-align: right;
+    flex: 1;
+}
+
+.payment-proof-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    background-color: #FFF8F0;
+    border: 2px dashed #E0D5C7;
+    border-radius: 12px;
+}
+
+.payment-proof-image {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.payment-proof-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #999;
+}
+
+.payment-proof-empty i {
+    font-size: 48px;
+    color: #D2A679;
+    margin-bottom: 10px;
+}
+
+.payment-proof-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+    .form-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-detail-container {
+        padding: 20px 0;
+    }
+
+    .order-detail-header {
+        padding: 0 15px;
+    }
+
+    .info-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .info-value {
+        text-align: left;
+    }
+}
+
 /* ===========================
    ERROR MESSAGES
 =========================== */

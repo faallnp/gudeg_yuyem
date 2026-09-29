@@ -60,8 +60,8 @@
     </div>
 
     <!-- Orders Table Section -->
-    <div class="orders-table-section">
-        <table class="orders-table">
+    <div class="table-responsive">
+        <table class="menu-table">
             <thead>
                 <tr>
                     <th>ORDER ID</th>

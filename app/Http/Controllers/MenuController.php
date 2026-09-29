@@ -30,7 +30,7 @@ class MenuController extends Controller
     {
         $menu->load('category');
 
-        // Ambil 3 menu lain dari kategori yang sama
+        //menu lain dari kategori yang sama
         $relatedMenus = Menu::where('category_id', $menu->category_id)
             ->where('id', '!=', $menu->id)
             ->take(3)
